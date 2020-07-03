@@ -49,6 +49,7 @@ Input variabel apa saja yang diperlukan nanti dalam proses pembuatan login form.
 Kemudian kita isi database terlebih dahulu dengan query { INSERT INTO `prak`.`user` (`firstname`, `lastname`, `email`, `password`, `date_created`, `date_update`) VALUES ('david', 'kuncoro', 'davidedyk19@gmail.com', '1234', '2020-07-16 08:55:43', '2020-07-10 08:55:47'); }. Nanti akan muncul hasilnya seperti berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427498-8402e800-bd14-11ea-8f99-50e5769a212f.png)
+
 Buka teks editor, disini saya menggunakan visual studio code. Kemudian buka folder praktik tadi hingga muncul di bagian kiri folder praktik seperti berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86427506-89603280-bd14-11ea-97e7-ba58f0902fe3.png)
@@ -107,45 +108,47 @@ Kemudian buka file header.php , paste code seperti berikut ini :
 
 Lalu Copy dari line 101 -117, buka file footer dan paste codenya ke dalam file footer.php. Seperti berikut ini : 
 
-Kita tadi telah memisahkan 3 bagian dalam login form yaitu header untuk bagian atas, login untuk body, dan footer untuk bagian bawah. Selanjutnya buka folder Controllers kemudian  buat file { User.php } fungus file ini yaitu sebagai controllers . 
-
 ![image](https://user-images.githubusercontent.com/62317435/86427656-f1af1400-bd14-11ea-8c77-d3252e512d54.png)
 
-Lalu pindah ke folder Views/templates/content.php . Isi code seperti berikut ini di dalam file content.php : 
+Kita tadi telah memisahkan 3 bagian dalam login form yaitu header untuk bagian atas, login untuk body, dan footer untuk bagian bawah. Selanjutnya buka folder Controllers kemudian  buat file { User.php } fungus file ini yaitu sebagai controllers . 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427663-f83d8b80-bd14-11ea-81ce-6170ecf85c10.png)
 
-Kemudian pindah ke file { wrapper.php } , tambahkanlah code seperti berikut ini : 
+
+Lalu pindah ke folder Views/templates/content.php . Isi code seperti berikut ini di dalam file content.php : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427676-0390b700-bd15-11ea-8c8f-3ecad6b37c72.png)
+
+Kemudian pindah ke file { wrapper.php } , tambahkanlah code seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/86427682-08ee0180-bd15-11ea-8e05-9d5f75727791.png)
+
 
 Sekarang kembali lagi kedalam folder Controllers/User.php, tambahkanlah code seperti berikut ini : 
 
 [fungsi code disini merupakan untuk mengatur data yang akan tampil ]
 
-![image](https://user-images.githubusercontent.com/62317435/86427682-08ee0180-bd15-11ea-8e05-9d5f75727791.png)
+![image](https://user-images.githubusercontent.com/62317435/86427691-0e4b4c00-bd15-11ea-9b89-2aa98e207c36.png)
 
 Kemudian buka folder Config dan pilih file Router.php. Ubah file pada line ke 19 dan 33 { dari Home menjadi User } disini penggantian Controllers dilakukan karena fungsi tampil sudah dibuat didalam file User.php 
 
-![image](https://user-images.githubusercontent.com/62317435/86427691-0e4b4c00-bd15-11ea-9b89-2aa98e207c36.png)
+![image](https://user-images.githubusercontent.com/62317435/86427701-14412d00-bd15-11ea-827c-83e66e334a72.png)
 
 Kemudian buka file header.php, buat link_url untuk menyesuaikan file yang berada di folder lain seperti pada line 14 dan 15 yang diblok biru. { <?= base_url('template') ?> } maksudnya link url buat menyamakan data yang berada di folder template agar sesuai dengan css ataupun js nya.
 
-![image](https://user-images.githubusercontent.com/62317435/86427701-14412d00-bd15-11ea-827c-83e66e334a72.png)
-
+![image](https://user-images.githubusercontent.com/62317435/86427716-1b683b00-bd15-11ea-97e0-4fbb16a44a46.png)
 Kemudian buka file footer.php, buat link_url untuk menyesuaikan file yang berada di folder lain seperti pada line 12 dan 13 yang diblok biru. { <?= base_url('template') ?> } maksudnya link url buat menyamakan data yang berada di folder template agar sesuai dengan css ataupun js nya.
 
-![image](https://user-images.githubusercontent.com/62317435/86427716-1b683b00-bd15-11ea-97e0-4fbb16a44a46.png)
+![image](https://user-images.githubusercontent.com/62317435/86427730-23c07600-bd15-11ea-8663-1554b2bfeac6.png)
 
 Setelah selesai, kita mencoba mengakses localhost:8080 untuk melihat hasil dari codingan login form. Seperti berikut ini  tampilannya : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427730-23c07600-bd15-11ea-8663-1554b2bfeac6.png)
+![image](https://user-images.githubusercontent.com/62317435/86427737-2a4eed80-bd15-11ea-8cad-e58081f5bc4e.png)
+
 
 •	Membuat Tampilan Register
 
 Kemudian kita akan membuat menu register, pertama pilih file { auth-register.html } yang berada di folder Public/pages. Kemudian salin seluruh code dan paste ke dalam file { register } dalam folder app/Views
-
-![image](https://user-images.githubusercontent.com/62317435/86427737-2a4eed80-bd15-11ea-8cad-e58081f5bc4e.png)
 
 ![image](https://user-images.githubusercontent.com/62317435/86427745-32a72880-bd15-11ea-8350-a716a36362a5.png)
 
