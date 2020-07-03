@@ -38,73 +38,74 @@ Kemudian pilih folder public hingga muncul tampilan seperti berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86427455-70578180-bd14-11ea-8d15-0ecc228ca6fa.png)
 
+![image](https://user-images.githubusercontent.com/62317435/86427466-764d6280-bd14-11ea-851a-aa59a8d5004f.png)
+
 Setelah selesai melihat tampilan dalam framework CI4. Selanjutnya kita mempersiapkan database. Kita buat database dengan nama prak. Kemudian kita buat juga tabel dengan nama user.
 
 Input variabel apa saja yang diperlukan nanti dalam proses pembuatan login form. Disini saya menggunakan variabel { firstname, lastname, email(primarykey), password, date_created, date_update } lalu isi seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427466-764d6280-bd14-11ea-851a-aa59a8d5004f.png)
+![image](https://user-images.githubusercontent.com/62317435/86427479-7baaad00-bd14-11ea-8852-1b98b224b133.png)
 
 Kemudian kita isi database terlebih dahulu dengan query { INSERT INTO `prak`.`user` (`firstname`, `lastname`, `email`, `password`, `date_created`, `date_update`) VALUES ('david', 'kuncoro', 'davidedyk19@gmail.com', '1234', '2020-07-16 08:55:43', '2020-07-10 08:55:47'); }. Nanti akan muncul hasilnya seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427479-7baaad00-bd14-11ea-8852-1b98b224b133.png)
-
-Buka teks editor, disini saya menggunakan visual studio code. Kemudian buka folder praktik tadi hingga muncul di bagian kiri folder praktik seperti berikut ini :
-
 ![image](https://user-images.githubusercontent.com/62317435/86427498-8402e800-bd14-11ea-8f99-50e5769a212f.png)
-
-Klik folder praktik kemudian pilih folder app, pilih lagi folder Config. Lalu buka App.php hingga muncul seperti berikut ini. Jika sudah pilih line 24, kemudian ubah yang ada di (“”) menjadi seperti yang ada di gambar berikut ini :
+Buka teks editor, disini saya menggunakan visual studio code. Kemudian buka folder praktik tadi hingga muncul di bagian kiri folder praktik seperti berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86427506-89603280-bd14-11ea-97e7-ba58f0902fe3.png)
 
-Scroll kebawah kemudian di line 36 hapus index.html . Jadi nanti isinya kosong. 
+Klik folder praktik kemudian pilih folder app, pilih lagi folder Config. Lalu buka App.php hingga muncul seperti berikut ini. Jika sudah pilih line 24, kemudian ubah yang ada di (“”) menjadi seperti yang ada di gambar berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86427515-8e24e680-bd14-11ea-89d8-43eebfa5c1ba.png)
 
-Setelah itu masih di folder Config, pilih database.php . Lalu akan muncul tampilan seperti berikut ini, nah disini kita isi beberapa data { username = ‘root’ , database=’prak’ }. Data yang kita isi yaitu username yang kita pakai { root } dan nama database yang telah kita buat tadi { prak }. Seperti berikut ini :
+Scroll kebawah kemudian di line 36 hapus index.html . Jadi nanti isinya kosong. 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427524-95e48b00-bd14-11ea-8ef2-44266fa92f60.png)
 
-Kemudian pilih file yang bernama env. Lalu rename file tersebut menjadi { .env } seperti contoh di gambar berikut ini : 
+Setelah itu masih di folder Config, pilih database.php . Lalu akan muncul tampilan seperti berikut ini, nah disini kita isi beberapa data { username = ‘root’ , database=’prak’ }. Data yang kita isi yaitu username yang kita pakai { root } dan nama database yang telah kita buat tadi { prak }. Seperti berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86427532-9c730280-bd14-11ea-8533-38424648fca0.png)
 
-Pada line 17 kita mengubah data menjadi { CI_ENVIRONMENT = development }. Seperti berikut ini : 
+Kemudian pilih file yang bernama env. Lalu rename file tersebut menjadi { .env } seperti contoh di gambar berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427557-ab59b500-bd14-11ea-8eb0-c8e49180618b.png)
 
-Kita buat folder baru di dalam folder public. Folder baru tersebut diberi nama { template } dimana di fodler ini nantinya akan berisi template login form. 
+Pada line 17 kita mengubah data menjadi { CI_ENVIRONMENT = development }. Seperti berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427568-b1e82c80-bd14-11ea-9c4a-3ff9911affc2.png)
 
-Setelah selesai membuat folder template, download template login form bebas ( disini saya menggunakan stisla ). Kemudian pindahkan seluruh file ke dalam folder (template), seperti berikut ini : 
+Kita buat folder baru di dalam folder public. Folder baru tersebut diberi nama { template } dimana di fodler ini nantinya akan berisi template login form. 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427582-b9a7d100-bd14-11ea-8be2-69159c1bc118.png)
 
-Kemudian pilih folder app/config/Views , setelah di dalam folder Views buatlah folder dengan nama { templates } yang dimana disini akan berisi beberapa file. Setelah itu kita buat file didalam folder tersebut { content.php, footer.php, header.php, wrapper.php }. Jadi didalam folder { templates } terdapat 4 file php yaitu { header, content, footer, dan wrapper }. Seperti contoh berikut ini : 
+Setelah selesai membuat folder template, download template login form bebas ( disini saya menggunakan stisla ). Kemudian pindahkan seluruh file ke dalam folder (template), seperti berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427608-c3313900-bd14-11ea-8e67-953045eb21d3.png)
 
-Kemudian masih di dalam folder Views, kita membuat 2 file baru yaitu login.php dan register.php . Dimana code dalam file ini nantinya akan kita panggil menjadi tampilan awal login form dan register. 
+Kemudian pilih folder app/config/Views , setelah di dalam folder Views buatlah folder dengan nama { templates } yang dimana disini akan berisi beberapa file. Setelah itu kita buat file didalam folder tersebut { content.php, footer.php, header.php, wrapper.php }. Jadi didalam folder { templates } terdapat 4 file php yaitu { header, content, footer, dan wrapper }. Seperti contoh berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427614-cb897400-bd14-11ea-98af-35b654fa23f9.png)
+
+Kemudian masih di dalam folder Views, kita membuat 2 file baru yaitu login.php dan register.php . Dimana code dalam file ini nantinya akan kita panggil menjadi tampilan awal login form dan register. 
+
+![image](https://user-images.githubusercontent.com/62317435/86427625-d2b08200-bd14-11ea-8889-7b35580761fb.png)
+
 
 •	Membuat tampilan Login Form
 
 Buka folder public/template/pages kemudian pilih { auth-login.html }, isi code ini adalah untuk tampilan login form. 
 
-![image](https://user-images.githubusercontent.com/62317435/86427625-d2b08200-bd14-11ea-8889-7b35580761fb.png)
-
-Copy semua data yang ada di { auth-login.html }, kemudian paste di app/Config/Views login.php . Seperti berikut ini, lalu copy dari line 1 – 18. 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427633-da702680-bd14-11ea-9ac3-d8f3e7fdc517.png)
 
-Kemudian buka file header.php , paste code seperti berikut ini : 
+Copy semua data yang ada di { auth-login.html }, kemudian paste di app/Config/Views login.php . Seperti berikut ini, lalu copy dari line 1 – 18. 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427643-e52abb80-bd14-11ea-95b3-550f2f57b06f.png)
 
-Lalu Copy dari line 101 -117, buka file footer dan paste codenya ke dalam file footer.php. Seperti berikut ini : 
+Kemudian buka file header.php , paste code seperti berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86427649-eb209c80-bd14-11ea-8428-604a3bc94369.png)
+
+Lalu Copy dari line 101 -117, buka file footer dan paste codenya ke dalam file footer.php. Seperti berikut ini : 
 
 Kita tadi telah memisahkan 3 bagian dalam login form yaitu header untuk bagian atas, login untuk body, dan footer untuk bagian bawah. Selanjutnya buka folder Controllers kemudian  buat file { User.php } fungus file ini yaitu sebagai controllers . 
 
