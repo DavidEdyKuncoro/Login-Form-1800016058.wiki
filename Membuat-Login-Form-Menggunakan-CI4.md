@@ -4,7 +4,7 @@ NIM : 1800016058
 
 Kelas Teori : C
 
-Kelas Praktikum : 
+Kelas Praktikum : E
 
 Pertama download terlebih dahulu Framework CI4. Setelah selesai download Framework CI4, silahkan di cek versi PHP yang ada pada laptop. Karena untuk Framework CI4 itu memerlukan versi php 7.2 keatas.
 
