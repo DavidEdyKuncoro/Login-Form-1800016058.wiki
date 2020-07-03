@@ -6,8 +6,6 @@ Kelas Teori : C
 
 Kelas Praktikum : 
 
-Langkah - Langkah Membuat Login Form Menggunakan CI4 : 
-
 Pertama download terlebih dahulu Framework CI4. Setelah selesai download Framework CI4, silahkan di cek versi PHP yang ada pada laptop. Karena untuk Framework CI4 itu memerlukan versi php 7.2 keatas.
 
 Langkah pengecekannya seperti berikut ini :
@@ -152,91 +150,91 @@ Kemudian kita akan membuat menu register, pertama pilih file { auth-register.htm
 
 ![image](https://user-images.githubusercontent.com/62317435/86427745-32a72880-bd15-11ea-8350-a716a36362a5.png)
 
-Setelah data di copy, kita akan menghapus bagian header dan footer. Karena bagian header dan footer tadi sudah dibuat pada file header.php dan footer.php 
-
 ![image](https://user-images.githubusercontent.com/62317435/86427762-405cae00-bd15-11ea-9fa0-6bff38fd8465.png)
+
+Setelah data di copy, kita akan menghapus bagian header dan footer. Karena bagian header dan footer tadi sudah dibuat pada file header.php dan footer.php 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427771-481c5280-bd15-11ea-8db8-204ce1dc5d30.png)
 
 ![image](https://user-images.githubusercontent.com/62317435/86427792-5ff3d680-bd15-11ea-9047-d8a468b7e939.png)
 
-Buka folder Controllers kemudian tambahkan code berikut pada file User.php. Penambahan method ini berfungsi agar dapat menampilkan menu register.
-
 ![image](https://user-images.githubusercontent.com/62317435/86427804-67b37b00-bd15-11ea-90ab-3f4f1d2c11e2.png)
 
-Setelah selesai kita coba mengaksenya dengan localhost/praktik/public/user/register .php , nanti akan muncul tampilan seperti berikut ini. Jika tampilannya tidak sesuai bisa diatur sesuai dengan keinginan kita di folder app/config/Views/register.php . 
+Buka folder Controllers kemudian tambahkan code berikut pada file User.php. Penambahan method ini berfungsi agar dapat menampilkan menu register.
 
 ![image](https://user-images.githubusercontent.com/62317435/86427823-700bb600-bd15-11ea-9a1b-9f724dddddc5.png)
 
-Kemudian kita membuat link url untuk pindah dari login form ke menu register { jadi ketika kita di dalam menu login kita cukup menekan buat akun untuk secara otomatis pindah ke laman register } seperti contoh gambar yang diberi tanda hijau : 
+Setelah selesai kita coba mengaksenya dengan localhost/praktik/public/user/register .php , nanti akan muncul tampilan seperti berikut ini. Jika tampilannya tidak sesuai bisa diatur sesuai dengan keinginan kita di folder app/config/Views/register.php . 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427832-7732c400-bd15-11ea-8d77-614426af962b.png)
 
-Caranya dengan menambahkan sedikit code {<a href="<?= base_url('user/register') ?>"> } pada bagian buat akun. Tujuan dari menambahkan code tersebut agar ketika kita mengklik  { Buat Akun } maka akan secara otomatis berpindah ke laman register. 
+Kemudian kita membuat link url untuk pindah dari login form ke menu register { jadi ketika kita di dalam menu login kita cukup menekan buat akun untuk secara otomatis pindah ke laman register } seperti contoh gambar yang diberi tanda hijau : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427845-7d28a500-bd15-11ea-87f9-a2d832118bd7.png)
 
-Contohnya seperti berikut ini ketika kita klik { Buat Akun } 
+Caranya dengan menambahkan sedikit code {<a href="<?= base_url('user/register') ?>"> } pada bagian buat akun. Tujuan dari menambahkan code tersebut agar ketika kita mengklik  { Buat Akun } maka akan secara otomatis berpindah ke laman register. 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427854-8285ef80-bd15-11ea-9405-2c6e5f75efc3.png)
 
-Maka akan secara otomatis pindah ke laman register. 
+Contohnya seperti berikut ini ketika kita klik { Buat Akun } 
 
 ![image](https://user-images.githubusercontent.com/62317435/86427860-89acfd80-bd15-11ea-9aaf-936bb4ecadad.png)
+
+Maka akan secara otomatis pindah ke laman register. 
+
+![image](https://user-images.githubusercontent.com/62317435/86427865-8dd91b00-bd15-11ea-916c-27128cd3c4d6.png)
 
 •	Membuat login form terhubung ke database
 
 Pertama karena pada template tidak ada { name } pada tombol button, maka kita beri name terlebih dahulu. Untuk code nya cukup { name=”login” } , seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427865-8dd91b00-bd15-11ea-916c-27128cd3c4d6.png)
+![image](https://user-images.githubusercontent.com/62317435/86427870-95002900-bd15-11ea-9103-49c2b5754be7.png)
 
 Kemudian kita mengecek apakah tombol button berfungsi jika kita klik tombol Login . Yaitu dengan memberi code logika { <? if (isset($_POST[‘login’])) { echo”Tombol berhasil”; ?> } seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427870-95002900-bd15-11ea-9103-49c2b5754be7.png)
+![image](https://user-images.githubusercontent.com/62317435/86427881-9c273700-bd15-11ea-9ae1-bdbfc82a07b5.png)
 
 Kemudian kita mengakses login form, dan isi email dan kata sandinya. Dikarenakan disini belum masuk pada koneksi dengan data yang berada di database. Jadi datanya bisa sembarang seperti dicontoh berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427881-9c273700-bd15-11ea-9ae1-bdbfc82a07b5.png)
+![image](https://user-images.githubusercontent.com/62317435/86427893-a0ebeb00-bd15-11ea-9f1f-761f93e68f4d.png)
 
 Kemudian klik button Login, dan lihat di bagian bawah ada tulisan { Tombol berhasil } ini artinya tombol button bisa digunakan dan siap kedalam logika untuk menghubungkan data ke dalam database. Contoh berhasil seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427893-a0ebeb00-bd15-11ea-9f1f-761f93e68f4d.png)
+![image](https://user-images.githubusercontent.com/62317435/86427901-a5180880-bd15-11ea-8890-93231237a456.png)
 
 Setelah itu kita membuat file koneksi terlebih dahulu. Untuk codenya  { <?php $conn = mysqli_connect("localhost","root","","prak");?> } , disini perintah mysqli_connect itu menghubung kan ke sql atau database. Kemudian (“localhost”,”root”,””,”prak”) itu maksudnya localhost karena kita berada di dalam folder htdoc xampp, root itu user dari database, yang kosong itu merupakan katasandi database { jika ada diisi, dan jika tidak ada bisa dikosongkan } , dan prak itu adalah nama database yang kita buat tadi. Contohnya kurang lebih seperti berikut ini :
 
-![image](https://user-images.githubusercontent.com/62317435/86427901-a5180880-bd15-11ea-8890-93231237a456.png)
+![image](https://user-images.githubusercontent.com/62317435/86427960-c842b800-bd15-11ea-9fa1-a002d1639d2e.png)
 
 Kemudian kita buat button login jika diklik maka akan mengakses koneksi yang telah kita bua tadi. Yaitu dengan code { include"../koneksi.php";} , ../ itu maksudnya letak file koneksi.php berada di luar folder Views. Contohnya seperti berikut ini :
 
-![image](https://user-images.githubusercontent.com/62317435/86427960-c842b800-bd15-11ea-9fa1-a002d1639d2e.png)
+![image](https://user-images.githubusercontent.com/62317435/86427969-ce389900-bd15-11ea-81cb-3ff831aca37c.png)
 
 Kemudian kita membuat variabel inputan data, dengan code {$email        = $_POST['email'];$password     = $_POST['password'];} , $email dan $password merupakan variabel. Kemudian [‘email] dan [‘password’] itu merupakan data yang nantinya kita input di login form. Jadi pada proses ini juga dilakukan penyimpanan data yang diPOST melalui kolom email dan password. Untuk contoh kodingannya kurang lebih seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86427969-ce389900-bd15-11ea-81cb-3ff831aca37c.png)
+![image](https://user-images.githubusercontent.com/62317435/86427977-d4c71080-bd15-11ea-8925-90674dbbfe29.png)
 
 Lanjut ke dalam proses pengecekan data yang diinput dengan yang ada didatabase. Codenya  {$cek_email  = mysqli_query( $conn," Select * FROM user WHERE email ='$email'");} ,pada proses ini terdapat query { select * FROM user Where email =’$email’” } maksudnya query ini mengecek dalam tabel user dimana email yang ada didatabase apakah sama dengan email yang diinputkan pada variabel email.
 
-![image](https://user-images.githubusercontent.com/62317435/86427977-d4c71080-bd15-11ea-8925-90674dbbfe29.png)
-
-Lalu proses menghitung row, dimana dalam proses ini jika email yang diinput sama dengan yang didatabase akan diberi nilai = 1, jika email yang diinputkan tidak ada maka akan diberi nilai = 0. Codenya { $row    = mysqli_num_rows($cek_email);} ,contohnya seperti berikut ini : 
-
 ![image](https://user-images.githubusercontent.com/62317435/86427983-d85a9780-bd15-11ea-830d-c9ef10f78700.png)
+
+Lalu proses menghitung row, dimana dalam proses ini jika email yang diinput sama dengan yang didatabase akan diberi nilai = 1, jika email yang diinputkan tidak ada maka akan diberi nilai = 0. Codenya { $row    = mysqli_num_rows($cek_email);} ,contohnya seperti berikut ini : 		
+![image](https://user-images.githubusercontent.com/62317435/86427995-dd1f4b80-bd15-11ea-9a3d-c158ce0d8299.png)
 
 kemudian lanjut kedalam proses logika pengecekan data didalam row. Jika data dalam row == 1 atau ditemukan maka akan lanjut ke dalam proses seleksi password, dan jika data dalam row != 1 atau data tidak ditemukan maka akan ada alert/pemberitahuan bahwa email yang diinputkan salah atau tidak terdaftar. 
 Codenya { if ( $row === 1 ) {} else { 
 //alert username salah 
-echo"<script> alert('Email salah atau Email tidak terdaftar')</script>"; }} ,seperti contoh berikut ini :  		
-
-![image](https://user-images.githubusercontent.com/62317435/86427995-dd1f4b80-bd15-11ea-9a3d-c158ce0d8299.png)
-
-Kemudian buat code untuk prosedur seleksi password, dengan fungsi { $fetch_password = mysqli_fetch_assoc($cek_email); } ,fungsi fetch ini untuk mengambil password dari database. Untuk contohnya kurang lebih seperti berikut ini : 
+echo"<script> alert('Email salah atau Email tidak terdaftar')</script>"; }} ,seperti contoh berikut ini :  
 
 ![image](https://user-images.githubusercontent.com/62317435/86428006-e6101d00-bd15-11ea-94f7-b8ba96cf32ac.png)
 
-Kemudian lanjut ke perintah untuk mengecek password yang diinput itu sama atau tidak dengan password yang ada didalam database. Dengan code { $cek_password  = $fetch_password['password']; } ,seperti contoh berikut ini : 
+Kemudian buat code untuk prosedur seleksi password, dengan fungsi { $fetch_password = mysqli_fetch_assoc($cek_email); } ,fungsi fetch ini untuk mengambil password dari database. Untuk contohnya kurang lebih seperti berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86428021-f627fc80-bd15-11ea-9f4b-6d2573cfcca5.png)
 
+Kemudian lanjut ke perintah untuk mengecek password yang diinput itu sama atau tidak dengan password yang ada didalam database. Dengan code { $cek_password  = $fetch_password['password']; } ,seperti contoh berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/86428037-00e29180-bd16-11ea-81c4-a902e0975e3e.png)
 Lanjut kelogika pengecekan password yang diinput dengan yang ada didatabase,dengan 
 
 code { 
@@ -247,12 +245,11 @@ else {echo"<script>document,location.href='maxim.php'</script>";} }
 
 disini jika $cek_password <> $password maka akan otomatis menampilkan alert/pemberitahuan bahwa Kata Sandi Salah. Sedangakan jika katasandi benar maka akan secara otomatis berpindah ke laman Maxim.com. Contohnya seperti berikut ini :
 
-
-![image](https://user-images.githubusercontent.com/62317435/86428037-00e29180-bd16-11ea-81c4-a902e0975e3e.png)
+![image](https://user-images.githubusercontent.com/62317435/86428051-08a23600-bd16-11ea-8ac7-fcfa7346f6e2.png)
 
 Jika sudah menyelesaikan logika koneksi kedalam database. Sekarang kita lihat dahulu isi dalam tabel user yang ada di database kita. Dengan query { SELECT * FROM USER; } ,jika query tersebut dieksekusi maka akan tampil seluruh data yang ada di tabel user. Contohnya seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86428051-08a23600-bd16-11ea-8ac7-fcfa7346f6e2.png)
+![image](https://user-images.githubusercontent.com/62317435/86428058-0d66ea00-bd16-11ea-8e75-66123aa0904c.png)
 
 Data yang ada didalam tabel User :
 
@@ -262,66 +259,66 @@ Email = davidedyk@gmail.com password = 12345qwer
 
 Email = tekwebdb@yahoo.com password = prakci4
 
-Kemudian kita akses lagi localhost:8080, setelah itu akan muncul tampilan seperti berikut ini : 
-
-![image](https://user-images.githubusercontent.com/62317435/86428058-0d66ea00-bd16-11ea-8e75-66123aa0904c.png)
-
-Jika kita langsung klik tombol login tanpa mengisi data email dan kata sandi. Maka akan muncul peringatan untuk wajib mengisi email dan kata sandi, seperti contoh berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86428065-12c43480-bd16-11ea-9e0f-cc8222a009d1.png)
 
-Sekarang kita mencoba mengisi data dengan kata sandi yang salah. Disini kita menggunakan email = davidedyk@gmail.com dan menggunakan katasandi = 1234. Contohnya seperti berikut ini :
+Kemudian kita akses lagi localhost:8080, setelah itu akan muncul tampilan seperti berikut ini : 
+
+Jika kita langsung klik tombol login tanpa mengisi data email dan kata sandi. Maka akan muncul peringatan untuk wajib mengisi email dan kata sandi, seperti contoh berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86428069-1788e880-bd16-11ea-8dbe-0f33af83d1f8.png)
 
-Muncul alert yang berisi “localhost:8080 says Kata sandi salah”, seperti contoh berikut ini :
+Sekarang kita mencoba mengisi data dengan kata sandi yang salah. Disini kita menggunakan email = davidedyk@gmail.com dan menggunakan katasandi = 1234. Contohnya seperti berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86428076-1b1c6f80-bd16-11ea-8958-35071a8370db.png)
 
-Sekarang kita coba untuk login tapi email yang kita inputkan itu tidak terdaftar dalam database. Disini kita menginput email = davidedyk19@gmail.com dan untuk katasandi = 12345qwer. Disini kita menggunakan katasandi yang benar namun email yang kita inputkan tidak sesuai yang ada didatabase, seperti contoh berikut ini :
+Muncul alert yang berisi “localhost:8080 says Kata sandi salah”, seperti contoh berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86428081-1eaff680-bd16-11ea-8114-f7c467f27b8f.png)
 
-Hasilnya akan memunculkan sebuah alert/peringatan bahwa Email salah atau Email tidak terdaftar. Seperti contoh berikut ini : 
+Sekarang kita coba untuk login tapi email yang kita inputkan itu tidak terdaftar dalam database. Disini kita menginput email = davidedyk19@gmail.com dan untuk katasandi = 12345qwer. Disini kita menggunakan katasandi yang benar namun email yang kita inputkan tidak sesuai yang ada didatabase, seperti contoh berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86428086-22dc1400-bd16-11ea-9f8d-f1b58961307d.png)
 
-Kemudian kita mencoba login dengan data yang benar dan yang ada didalam database. Kita menggunakan email = tekwebdb@yahoo.com dan katasandi = . prakci4, seperti contoh berikut ini :
+Hasilnya akan memunculkan sebuah alert/peringatan bahwa Email salah atau Email tidak terdaftar. Seperti contoh berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86428097-27a0c800-bd16-11ea-8dc3-710c36e994f7.png)
 
-Klik button login, maka secara otomatis proses koneksi kedb berjalan dan akan muncul hasil nya “localhost:8080/maxim.php”, tampilan yang akan pindah ke Maxim.php jika database benar. Seperti berikut ini : 
+Kemudian kita mencoba login dengan data yang benar dan yang ada didalam database. Kita menggunakan email = tekwebdb@yahoo.com dan katasandi = . prakci4, seperti contoh berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86428105-2bcce580-bd16-11ea-8a8c-14f5dd80ad89.png)
+
+Klik button login, maka secara otomatis proses koneksi kedb berjalan dan akan muncul hasil nya “localhost:8080/maxim.php”, tampilan yang akan pindah ke Maxim.php jika database benar. Seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/86428113-31c2c680-bd16-11ea-92e4-33b86c854a83.png)
 
 •	Membuat data registrasi tersimpan kedalam database 
 
 Pertama buka app/Models, kemudian bikin new file dengan nama M_user.php, dan masukkan code seperti berikut ini : 
 
-![image](https://user-images.githubusercontent.com/62317435/86428113-31c2c680-bd16-11ea-92e4-33b86c854a83.png)
+![image](https://user-images.githubusercontent.com/62317435/86428211-68004600-bd16-11ea-869a-fcf4dc5e03f9.png)
 
 Kemudian tambahkan code { use CodeIgniter\Controller; use App\Models\M_user; } ,seperti contoh berikut ini :
 
-![image](https://user-images.githubusercontent.com/62317435/86428211-68004600-bd16-11ea-869a-fcf4dc5e03f9.png)
+![image](https://user-images.githubusercontent.com/62317435/86428225-6df62700-bd16-11ea-94d7-5e40c017f9bc.png)
 
 Kemudian buat method regis yang berfungsi untuk menyimpan data inputan kedalam database. Codenya seperti berikut ini :
 
-![image](https://user-images.githubusercontent.com/62317435/86428225-6df62700-bd16-11ea-94d7-5e40c017f9bc.png)
-
-Kemudian tambahkan code { action="<?= base_url('User/regis')?>"} ,tujuannya agar method regis di Controllers berfungsi pada menu register.
-
 ![image](https://user-images.githubusercontent.com/62317435/86428233-73ec0800-bd16-11ea-98a2-0daaf6c5c7af.png)
 
-•	Membuat Flash Data 
-
-Pertama buka file User.php difolder app/Controllers. Setelah itu tambahkan code { session()-> setFlashdata('message','Registrasi'); }, dibawah $save. Seperti berikut ini : 
+Kemudian tambahkan code { action="<?= base_url('User/regis')?>"} ,tujuannya agar method regis di Controllers berfungsi pada menu register. 
 
 ![image](https://user-images.githubusercontent.com/62317435/86428249-7a7a7f80-bd16-11ea-93e0-51003d3bc351.png)
 
-Kemudian panggil bagian message yang dibuat pada file User.php di file login.php. Code berikut ini akan menampilkan pemberitahuan jika registrasi berhasil. Contoh codenya seperti berikut ini : 
+•	Membuat Flash Data 
+
+Pertama buka file User.php difolder app/Controllers. Setelah itu tambahkan code { session()-> setFlashdata('message','Registrasi'); }, dibawah $save. Seperti berikut ini :
 
 ![image](https://user-images.githubusercontent.com/62317435/86428266-81a18d80-bd16-11ea-8e2f-64e006fe9fab.png)
 
+Kemudian panggil bagian message yang dibuat pada file User.php di file login.php. Code berikut ini akan menampilkan pemberitahuan jika registrasi berhasil. Contoh codenya seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/86428282-8a925f00-bd16-11ea-9346-5075bb9ac236.png)
 Lalu kita buka menu register di localhost/praktik/public/user/register.php. Akan muncul tampilan seperti berikut ini, kemudian isi data seperti berikut ini : 
 
 	Nama depan = Lionel 
@@ -338,17 +335,13 @@ Lalu kita buka menu register di localhost/praktik/public/user/register.php. Akan
 
 Setelah mengisi data tersebut kemudian klik button Daftar. 
 
-![image](https://user-images.githubusercontent.com/62317435/86428282-8a925f00-bd16-11ea-9346-5075bb9ac236.png)
+![image](https://user-images.githubusercontent.com/62317435/86428298-92520380-bd16-11ea-81aa-59ba20e25be7.png)
 
 Jika berhasil akan muncul Flashdata/pemberitahuan seperti berikut ini :
 
-![image](https://user-images.githubusercontent.com/62317435/86428298-92520380-bd16-11ea-81aa-59ba20e25be7.png)
-
-Setelah berhasil, buka kembali sqlyog. Kemudian masukkan query “SELECT * FROM USER” untuk menampilkan semua data yang ada ditabel user. Seperti dicontoh data Lionel Messi yang melakukan registrasi sudah tersimpan didalam database kita. Seperti contoh berikut ini : 
-
 ![image](https://user-images.githubusercontent.com/62317435/86428311-9aaa3e80-bd16-11ea-9236-584ff9892fed.png)
 
-Kemudian kita mencoba login menggunakan akun yang sudah kita registrasi tadi. Kita isi Email = messi10@gmail.com dan katasandi = messi12345, seperti berikut ini : 
+Setelah berhasil, buka kembali sqlyog. Kemudian masukkan query “SELECT * FROM USER” untuk menampilkan semua data yang ada ditabel user. Seperti dicontoh data Lionel Messi yang melakukan registrasi sudah tersimpan didalam database kita. Seperti contoh berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86428331-a138b600-bd16-11ea-995c-2e452c740531.png)
 
@@ -359,3 +352,16 @@ Kemudian kita mencoba login menggunakan akun yang sudah kita registrasi tadi. Ki
 Secara otomatis karena datanya sudah tersimpan kedalam database. Maka akan langsung masuk ke dalam tampilan Maxim.php seperti berikut ini : 
 
 ![image](https://user-images.githubusercontent.com/62317435/86428353-b01f6880-bd16-11ea-951f-bd70d6b85d9f.png)
+
+Sekian tutorial membuat login form dan register menggunakan CI4 dan Mysql. 
+
+Beberapa referensi dalam pengerjaan tugas : 
+
+https://youtu.be/x42yb5GoR-Q
+
+https://youtu.be/LFlmr_rWiz0
+
+https://youtu.be/EfsOllskPHQ
+
+
+
